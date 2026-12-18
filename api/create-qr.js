@@ -12,7 +12,7 @@ export default async function handler(req, res) {
   }
 
   try {
-    const { name, email, mobile, amount = 599 } = req.body || {};
+    const { name, email, mobile, amount = 1 } = req.body || {};
 
     if (!email && !mobile) {
       return res.status(400).json({ error: 'Email or mobile is required' });
