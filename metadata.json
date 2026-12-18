@@ -1,0 +1,6 @@
+{
+  "name": "Gurukul SSC Exam Maharashtra",
+  "description": "Maharashtra State Board Class 10 (SSC) exam preparation app with Marathi, Hindi, and English mediums, complete 2018-19 syllabus, Gemini AI-generated MCQs, and progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

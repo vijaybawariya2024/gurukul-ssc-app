@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- recaptcha_site_key is resolved dynamically at runtime in AppCheckSetup.kt -->
+    <issue id="UnusedResources">
+        <ignore regexp="recaptcha_site_key" />
+    </issue>
+
+    <!-- Dependency and AGP/Gradle versions are pinned as a tested compatible group by the runtime environment -->
+    <issue id="GradleDependency" severity="ignore" />
+    <issue id="AndroidGradlePluginVersion" severity="ignore" />
+    <issue id="NewerVersionAvailable" severity="ignore" />
+</lint>
