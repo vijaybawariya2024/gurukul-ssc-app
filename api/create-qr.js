@@ -12,7 +12,7 @@ export default async function handler(req, res) {
   }
 
   try {
-    const { name, email, mobile, amount = 1 } = req.body || {};
+    const { name, email, mobile, amount = 599 } = req.body || {};
 
     if (!email && !mobile) {
       return res.status(400).json({ error: 'Email or mobile is required' });
@@ -41,7 +41,7 @@ export default async function handler(req, res) {
         name: 'Gurukul SSC Exam Pro',
         usage: 'single_use',
         fixed_amount: true,
-        payment_amount: 100,
+        payment_amount: Math.round(Number(amount) * 100),
         description: 'Gurukul SSC 180-Day Pro Subscription',
         close_by: closeBy,
         notes: {
