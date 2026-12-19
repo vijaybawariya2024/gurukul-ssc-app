@@ -9,21 +9,52 @@
     .card { max-width: 420px; margin: auto; background: #1e293b; border-radius: 16px; padding: 28px 20px; box-shadow: 0 8px 24px rgba(0,0,0,0.4); }
     h1 { font-size: 24px; margin-bottom: 8px; color: #facc15; }
     p { font-size: 15px; color: #cbd5e1; line-height: 1.5; }
-    .btn { display: block; background: #22c55e; color: #052e16; font-weight: bold; font-size: 18px; text-decoration: none; padding: 14px; border-radius: 10px; margin: 20px 0; }
+    .status { background: #14532d; color: #bbf7d0; padding: 10px; border-radius: 8px; font-size: 14px; margin: 14px 0; }
+    .btn { display: block; background: #22c55e; color: #052e16; font-weight: bold; font-size: 18px; text-decoration: none; padding: 14px; border-radius: 10px; margin: 18px 0; }
     .steps { text-align: left; background: #0f172a; padding: 14px; border-radius: 10px; font-size: 14px; color: #e2e8f0; }
+    .help-box { margin-top: 14px; font-size: 13px; color: #fde047; display: none; background: #422006; padding: 12px; border-radius: 8px; }
   </style>
 </head>
 <body>
   <div class="card">
     <h1>Gurukul SSC Exam App</h1>
+    <div class="status" id="statusText">⏳ आपका ऐप कुछ ही सेकंड में डाउनलोड होना शुरू हो रहा है...</div>
     <p>10वीं (SSC) बोर्ड परीक्षा की तैयारी के लिए — फ्री मॉक टेस्ट और 2020–2026 के सभी पेपर।</p>
-    <a class="btn" href="https://github.com/vijaybawariya2024/gurukul-ssc-app/releases/download/v1.0/Gurukul.SSC.Exam.apk">📲 अभी ऐप डाउनलोड करें (Free)</a>
+
+    <a class="btn" id="downloadBtn" href="https://gurukul-ssc-app.vercel.app">📲 यहाँ से ऐप डाउनलोड करें (Free)</a>
+
+    <div class="help-box" id="helpBox">
+      ⚠️ अगर डाउनलोड शुरू नहीं हुआ या कैंसिल हो गया है, तो ऊपर दिए गए हरे बटन <b>"यहाँ से ऐप डाउनलोड करें"</b> पर क्लिक करें।
+    </div>
+
     <div class="steps">
       <strong>इंस्टॉल करने के 3 आसान स्टेप:</strong><br/>
-      1. ऊपर हरे बटन पर क्लिक करके ऐप डाउनलोड करें।<br/>
-      2. डाउनलोड होने के बाद फाइल पर क्लिक करें।<br/>
-      3. अगर फोन पूछे, तो <b>Allow / Install anyway</b> दबाएँ।
+      1. डाउनलोड होने के बाद फाइल पर क्लिक करें।<br/>
+      2. अगर फोन पूछे, तो <b>Download anyway / Allow</b> दबाएँ।<br/>
+      3. <b>Install</b> दबाकर ऐप खोलें।
     </div>
   </div>
+
+  <script>
+    const apkUrl = "https://gurukul-ssc-app.vercel.app";
+
+    // पेज खुलते ही 1.5 सेकंड में ऑटो-डाउनलोड शुरू होगा
+    window.addEventListener("load", function () {
+      setTimeout(function () {
+        const a = document.createElement("a");
+        a.href = apkUrl;
+        a.download = "gurukul-ssc.apk";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+      }, 1500);
+
+      // 4 सेकंड बाद रिमाइंडर बॉक्स दिखेगा (अगर यूज़र ने कैंसिल किया हो या ऑटो-डाउनलोड न चला हो)
+      setTimeout(function () {
+        document.getElementById("statusText").innerText = "✅ डाउनलोड शुरू न हुआ हो तो नीचे हरा बटन दबाएँ:";
+        document.getElementById("helpBox").style.display = "block";
+      }, 4000);
+    });
+  </script>
 </body>
 </html>
