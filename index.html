@@ -21,10 +21,10 @@
     <div class="status" id="statusText">⏳ आपका ऐप कुछ ही सेकंड में डाउनलोड होना शुरू हो रहा है...</div>
     <p>10वीं (SSC) बोर्ड परीक्षा की तैयारी के लिए — फ्री मॉक टेस्ट और 2020–2026 के सभी पेपर।</p>
 
-    <a class="btn" id="downloadBtn" href="https://gurukul-ssc-app.vercel.app">📲 यहाँ से ऐप डाउनलोड करें (Free)</a>
+    <a class="btn" href="https://github.com/vijaybawariya2024/gurukul-ssc-app/releases/download/v1.0/Gurukul.SSC.Exam.apk">📲 यहाँ से ऐप डाउनलोड करें (Free)</a>
 
     <div class="help-box" id="helpBox">
-      ⚠️ अगर डाउनलोड शुरू नहीं हुआ या कैंसिल हो गया है, तो ऊपर दिए गए हरे बटन <b>"यहाँ से ऐप डाउनलोड करें"</b> पर क्लिक करें।
+      ⚠️ अगर डाउनलोड शुरू नहीं हुआ या कैंसिल हो गया है, तो ऊपर हरे बटन <b>"यहाँ से ऐप डाउनलोड करें"</b> पर क्लिक करें।
     </div>
 
     <div class="steps">
@@ -36,22 +36,15 @@
   </div>
 
   <script>
-    const apkUrl = "https://gurukul-ssc-app.vercel.app";
+    const apkUrl = "https://github.com/vijaybawariya2024/gurukul-ssc-app/releases/download/v1.0/Gurukul.SSC.Exam.apk";
 
-    // पेज खुलते ही 1.5 सेकंड में ऑटो-डाउनलोड शुरू होगा
     window.addEventListener("load", function () {
       setTimeout(function () {
-        const a = document.createElement("a");
-        a.href = apkUrl;
-        a.download = "gurukul-ssc.apk";
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
+        window.location.href = apkUrl;
       }, 1500);
 
-      // 4 सेकंड बाद रिमाइंडर बॉक्स दिखेगा (अगर यूज़र ने कैंसिल किया हो या ऑटो-डाउनलोड न चला हो)
       setTimeout(function () {
-        document.getElementById("statusText").innerText = "✅ डाउनलोड शुरू न हुआ हो तो नीचे हरा बटन दबाएँ:";
+        document.getElementById("statusText").innerText = "✅ डाउनलोड शुरू न हुआ हो तो ऊपर हरा बटन दबाएँ:";
         document.getElementById("helpBox").style.display = "block";
       }, 4000);
     });
