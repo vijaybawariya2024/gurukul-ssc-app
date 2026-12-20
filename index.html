@@ -13,6 +13,7 @@
     .btn { display: block; background: #22c55e; color: #052e16; font-weight: bold; font-size: 18px; text-decoration: none; padding: 14px; border-radius: 10px; margin: 18px 0; }
     .steps { text-align: left; background: #0f172a; padding: 14px; border-radius: 10px; font-size: 14px; color: #e2e8f0; }
     .help-box { margin-top: 14px; font-size: 13px; color: #fde047; display: none; background: #422006; padding: 12px; border-radius: 8px; }
+    .support { margin-top: 14px; font-size: 13px; color: #93c5fd; }
   </style>
 </head>
 <body>
@@ -21,6 +22,7 @@
     <div class="status" id="statusText">⏳ आपका ऐप कुछ ही सेकंड में डाउनलोड होना शुरू हो रहा है...</div>
     <p>10वीं (SSC) बोर्ड परीक्षा की तैयारी के लिए — फ्री मॉक टेस्ट और 2020–2026 के सभी पेपर।</p>
 
+    <!-- जगह 1: हरे बटन का डाउनलोड लिंक -->
     <a class="btn" href="https://github.com/vijaybawariya2024/gurukul-ssc-app/releases/download/v1.0/Gurukul.SSC.Exam.apk">📲 यहाँ से ऐप डाउनलोड करें (Free)</a>
 
     <div class="help-box" id="helpBox">
@@ -33,9 +35,12 @@
       2. अगर फोन पूछे, तो <b>Download anyway / Allow</b> दबाएँ।<br/>
       3. <b>Install</b> दबाकर ऐप खोलें।
     </div>
+
+    <div class="support">अपग्रेडेशन या किसी सहायता के लिए आप हमें इस नंबर से कांटेक्ट करें: <b>9307686043</b></div>
   </div>
 
   <script>
+    // जगह 2: ऑटो-डाउनलोड के लिए apkUrl
     const apkUrl = "https://github.com/vijaybawariya2024/gurukul-ssc-app/releases/download/v1.0/Gurukul.SSC.Exam.apk";
 
     window.addEventListener("load", function () {
