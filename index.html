@@ -11,6 +11,10 @@
     .emotion { font-size: 15px; color: #f8fafc; line-height: 1.55; margin: 10px 0 14px; }
     .quote { background: #0f172a; border-left: 4px solid #facc15; padding: 12px 14px; text-align: left; border-radius: 8px; font-size: 14px; color: #e2e8f0; margin: 12px 0; }
     .status { background: #14532d; color: #bbf7d0; padding: 10px; border-radius: 8px; font-size: 14px; margin: 14px 0; }
+    .video-guide-9x16 { max-width: 360px; width: 100%; margin: 16px auto; padding: 12px; border-radius: 14px; background: #0f172a; border: 1px solid #334155; box-sizing: border-box; }
+    .video-guide-title { font-size: 14px; font-weight: bold; color: #facc15; margin-bottom: 8px; text-align: center; }
+    .video-guide-frame { position: relative; width: 100%; padding-bottom: 177.78%; height: 0; border-radius: 12px; overflow: hidden; background: #020617; }
+    .video-guide-frame iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
     .btn { display: block; background: #22c55e; color: #052e16; font-weight: bold; font-size: 18px; text-decoration: none; padding: 15px; border-radius: 10px; margin: 16px 0; }
     .points { text-align: left; background: #0f172a; padding: 14px; border-radius: 10px; font-size: 14px; color: #e2e8f0; line-height: 1.6; }
     .steps { text-align: left; background: #0f172a; padding: 14px; border-radius: 10px; font-size: 13.5px; color: #cbd5e1; margin-top: 12px; line-height: 1.55; }
@@ -31,25 +35,41 @@
 
     <div class="status" id="statusText">⏳ आपका ऐप कुछ ही सेकंड में डाउनलोड होना शुरू हो रहा है...</div>
 
+    <!-- 9:16 वीडियो गाइड — फ्री डाउनलोड बटन और इंस्टॉलेशन गाइड के ठीक ऊपर -->
+    <div class="video-guide-9x16">
+      <div class="video-guide-title">
+        App Guide: ऐप क्या है, कैसे इंस्टॉल और यूज़ करें
+      </div>
+      <div class="video-guide-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/YK-MptS5vzQ?rel=0&playsinline=1"
+          title="Gurukul SSC Exam Maharashtra App Guide"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+
     <a class="btn" href="https://github.com/vijaybawariya2024/gurukul-ssc-app/releases/download/v1.0/Gurukul.SSC.Exam.apk">📲 अभी फ़्री ऐप डाउनलोड करें</a>
 
     <div class="help-box" id="helpBox">
       ⚠️ डाउनलोड अपने आप शुरू न हुआ हो, तो ऊपर हरे बटन <b>"अभी फ़्री ऐप डाउनलोड करें"</b> पर क्लिक करें।
     </div>
 
-    <div class="points">
-      <strong>अंदर क्या-क्या मिलेगा:</strong><br/>
-      • <b>मार्च 2026 का बोर्ड पेपर</b> तुरंत देखने के लिए खुला<br/>
-      • <b>25 प्रश्न / 50 मार्क्स</b> प्रैक्टिस सेट + साफ़ सॉल्यूशन<br/>
-      • मराठी, हिंदी और अंग्रेज़ी में पढ़ने में आसान व्यू<br/>
-      • टीचर्स और पेरेंट्स — दोनों के लिए काम का रिवीज़न साथी
-    </div>
-
     <div class="steps">
       <strong>इंस्टॉल करने के 3 आसान स्टेप:</strong><br/>
-      1. डाउनलोड होने के बाद फ़ाइल पर क्लिक करें।<br/>
-      2. फ़ोन पूछे तो <b>Download anyway / Allow</b> दबाएँ।<br/>
-      3. <b>Install</b> दबाकर ऐप खोलें।
+1. डाउनलोड होने के बाद फ़ाइल पर क्लिक करें।<br/>
+2. फ़ोन पूछे तो <b>Download anyway / Allow</b> दबाएँ।<br/>
+3. <b>Install</b> दबाकर ऐप खोलें।
+    </div>
+
+    <div class="points">
+      <strong>अंदर क्या-क्या मिलेगा:</strong><br/>
+- <b>मार्च 2026 का बोर्ड पेपर</b> तुरंत देखने के लिए खुला<br/>
+- <b>25 प्रश्न / 50 मार्क्स</b> प्रैक्टिस सेट + साफ़ सॉल्यूशन<br/>
+- मराठी, हिंदी और अंग्रेज़ी में पढ़ने में आसान व्यू<br/>
+- टीचर्स और पेरेंट्स — दोनों के लिए काम का रिवीज़न साथी
     </div>
 
     <div class="support">किसी भी सहायता के लिए इस नंबर पे कॉल करें: <b>9307686043</b></div>
@@ -71,18 +91,3 @@
   </script>
 </body>
 </html>
-<div class="video-guide-9x16" style="max-width: 360px; width: 100%; margin: 20px auto; padding: 12px; border-radius: 14px; background: #1e293b; border: 1px solid #334155;">
-  <div style="font-size: 14px; font-weight: 700; color: #facc15; margin-bottom: 8px; text-align: center;">
-    App Guide: ऐप क्या है, कैसे इंस्टॉल और यूज़ करें
-  </div>
-  <div style="position: relative; width: 100%; padding-bottom: 177.78%; height: 0; border-radius: 12px; overflow: hidden; background: #0f172a;">
-    <iframe
-      src="https://www.youtube-nocookie.com/embed/YK-MptS5vzQ?rel=0&playsinline=1"
-      title="Gurukul SSC Exam Maharashtra App Guide"
-      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
-      loading="lazy"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
-    </iframe>
-  </div>
-</div>
