@@ -66,7 +66,7 @@ export default async function handler(req, res) {
       const subData = {
         isPro: true,
         status: "paid",
-        amount: payment.amount ? Math.round(payment.amount / 100) : 599,
+        amount: payment.amount ? Math.round(payment.amount / 100) : 299,
         paymentId: payment.id || "",
         email: email || "",
         mobile: mobile || "",
