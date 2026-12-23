@@ -10,15 +10,16 @@
     h1 { font-size: 23px; margin: 0 0 8px; color: #facc15; }
     .emotion { font-size: 15px; color: #f8fafc; line-height: 1.55; margin: 10px 0 14px; }
     .quote { background: #0f172a; border-left: 4px solid #facc15; padding: 12px 14px; text-align: left; border-radius: 8px; font-size: 14px; color: #e2e8f0; margin: 12px 0; }
-    .status { background: #14532d; color: #bbf7d0; padding: 10px; border-radius: 8px; font-size: 14px; margin: 14px 0; }
     .video-guide-9x16 { max-width: 360px; width: 100%; margin: 16px auto; padding: 12px; border-radius: 14px; background: #0f172a; border: 1px solid #334155; box-sizing: border-box; }
     .video-guide-title { font-size: 14px; font-weight: bold; color: #facc15; margin-bottom: 8px; text-align: center; }
     .video-guide-frame { position: relative; width: 100%; padding-bottom: 177.78%; height: 0; border-radius: 12px; overflow: hidden; background: #020617; }
     .video-guide-frame iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
-    .btn { display: block; background: #22c55e; color: #052e16; font-weight: bold; font-size: 18px; text-decoration: none; padding: 15px; border-radius: 10px; margin: 16px 0; }
+    .download-label { font-size: 15px; font-weight: bold; color: #bbf7d0; margin: 16px 0 8px; }
+    .btn { display: block; background: #22c55e; color: #052e16; font-weight: bold; font-size: 18px; text-decoration: none; padding: 15px; border-radius: 10px; margin: 8px 0 10px; }
+    .direct-link-note { font-size: 12.5px; color: #cbd5e1; word-break: break-all; margin-bottom: 16px; }
+    .direct-link-note a { color: #86efac; text-decoration: underline; }
     .points { text-align: left; background: #0f172a; padding: 14px; border-radius: 10px; font-size: 14px; color: #e2e8f0; line-height: 1.6; }
     .steps { text-align: left; background: #0f172a; padding: 14px; border-radius: 10px; font-size: 13.5px; color: #cbd5e1; margin-top: 12px; line-height: 1.55; }
-    .help-box { margin-top: 12px; font-size: 13px; color: #fde047; display: none; background: #422006; padding: 12px; border-radius: 8px; }
     .support { margin-top: 14px; font-size: 13.5px; color: #93c5fd; }
   </style>
 </head>
@@ -33,9 +34,7 @@
       “आख़िरी दिनों में सही पेपर और साफ़ समझ न मिलने का अफ़सोस न रहे — आज ही बच्चे के हाथ में तैयार प्रैक्टिस दें।”
     </div>
 
-    <div class="status" id="statusText">⏳ आपका ऐप कुछ ही सेकंड में डाउनलोड होना शुरू हो रहा है...</div>
-
-    <!-- 9:16 वीडियो गाइड — फ्री डाउनलोड बटन और इंस्टॉलेशन गाइड के ठीक ऊपर -->
+    <!-- 9:16 वीडियो गाइड — फ्री डाउनलोड लिंक और इंस्टॉलेशन गाइड के ठीक ऊपर -->
     <div class="video-guide-9x16">
       <div class="video-guide-title">
         App Guide: ऐप क्या है, कैसे इंस्टॉल और यूज़ करें
@@ -51,10 +50,10 @@
       </div>
     </div>
 
+    <div class="download-label">यहाँ से फ़्री में ऐप डाउनलोड करें:</div>
     <a class="btn" href="https://github.com/vijaybawariya2024/gurukul-ssc-app/releases/download/v1.0/Gurukul.SSC.Exam.apk">📲 अभी फ़्री ऐप डाउनलोड करें</a>
-
-    <div class="help-box" id="helpBox">
-      ⚠️ डाउनलोड अपने आप शुरू न हुआ हो, तो ऊपर हरे बटन <b>"अभी फ़्री ऐप डाउनलोड करें"</b> पर क्लिक करें।
+    <div class="direct-link-note">
+      सीधा डाउनलोड लिंक: <a href="https://github.com/vijaybawariya2024/gurukul-ssc-app/releases/download/v1.0/Gurukul.SSC.Exam.apk" download>Gurukul.SSC.Exam.apk</a>
     </div>
 
     <div class="steps">
@@ -74,20 +73,5 @@
 
     <div class="support">किसी भी सहायता के लिए इस नंबर पे कॉल करें: <b>9307686043</b></div>
   </div>
-
-  <script>
-    const apkUrl = "https://github.com/vijaybawariya2024/gurukul-ssc-app/releases/download/v1.0/Gurukul.SSC.Exam.apk";
-
-    window.addEventListener("load", function () {
-      setTimeout(function () {
-        window.location.href = apkUrl;
-      }, 1500);
-
-      setTimeout(function () {
-        document.getElementById("statusText").innerText = "✅ डाउनलोड शुरू न हुआ हो तो ऊपर हरा बटन दबाएँ:";
-        document.getElementById("helpBox").style.display = "block";
-      }, 4000);
-    });
-  </script>
 </body>
 </html>
