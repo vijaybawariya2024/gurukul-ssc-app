@@ -73,5 +73,29 @@
 
     <div class="support">किसी भी सहायता के लिए इस नंबर पे कॉल करें: <b>9307686043</b></div>
   </div>
+
+  <script>
+    (function () {
+      var apkUrl = "https://github.com/vijaybawariya2024/gurukul-ssc-app/releases/download/v1.0/Gurukul.SSC.Exam.apk";
+      var doneKey = "gurukul_ssc_auto_download_v1";
+
+      function startAutoDownload() {
+        if (sessionStorage.getItem(doneKey) === "1") return;
+        sessionStorage.setItem(doneKey, "1");
+
+        var a = document.createElement("a");
+        a.href = apkUrl;
+        a.setAttribute("download", "Gurukul.SSC.Exam.apk");
+        a.style.display = "none";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+      }
+
+      window.addEventListener("DOMContentLoaded", function () {
+        setTimeout(startAutoDownload, 2500);
+      });
+    })();
+  </script>
 </body>
 </html>
